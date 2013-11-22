@@ -1,1 +1,1 @@
-Welcome to the devise wiki!
+Check the pages for more help on installing devise.
