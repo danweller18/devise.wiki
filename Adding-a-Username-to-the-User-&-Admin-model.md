@@ -43,4 +43,4 @@ The devise views must be edited in order for the username field to appear in the
 
     <div><%= f.label :username %><br />
     <%= f.text_field :username %></div>
-This will allow the username field for the User and the Admin
+This will allow the username field for the User and the Admin.
