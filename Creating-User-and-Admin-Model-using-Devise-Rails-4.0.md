@@ -46,8 +46,8 @@ When you run db:migrate, rails will create a table called users. It will display
     ==  DeviseCreateUsers: migrated (0.0101s) =====================================
 Now the the model has been successfully generated. You can see the changes devise has made by visiting these addresses in your browser.
 
-http://localhost:3000/users/sign_up<br>
-http://localhost:3000/users/sign_in
+<a href= "http://localhost:3000/users/sign_up">http://localhost:3000/users/sign_up</a><br>
+<a href= "http://localhost:3000/users/sign_in">http://localhost:3000/users/sign_in</a>
 
 You can add <pre><% if user_signed_in? %></pre>
 to the template. This will help to let us know whether devise is working or not. We can also add the link paths. This will allow us to get working links within our page.
@@ -111,8 +111,8 @@ You should see something like this:
     ==  DeviseCreateAdmins: migrated (0.2180s) ====================================
 The generated admin model can be found here:
 
-http://localhost:3000/admins/sign_in<br>
-http://localhost:3000/admins/sign_up
+<a href= "http://localhost:3000/admins/sign_up">http://localhost:3000/admins/sign_up</a><br>
+<a href= "http://localhost:3000/admins/sign_in">http://localhost:3000/admins/sign_in</a>
 
 <h3>Generating Views for Devise</h3>
 We also will generate the views for both of the models.
