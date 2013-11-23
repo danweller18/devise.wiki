@@ -1,1 +1,1 @@
-Check the pages for more help on installing devise.
+I am making tutorials for devise using rails 4.0
