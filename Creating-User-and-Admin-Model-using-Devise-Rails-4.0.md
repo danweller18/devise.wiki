@@ -11,9 +11,6 @@ In this tutorial I will be using the following gems
 
     Rails 4.0
     Devise 3.2
-    PostgresSQL 9.1
-
-Using PostgreSQL is optional. If you would like to use it then you can follow the railscast to learn how to set it up. http://railscasts.com/episodes/342-migrating-to-postgresql
 
 This tutorial will show you how to create two models within devise. We will create a User and Admin model.
 <h3>Installing Devise</h3>
