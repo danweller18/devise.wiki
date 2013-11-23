@@ -58,4 +58,29 @@ will allow us to change our password and delete our account.
 <pre>destroy_user_session_path</pre>
 will allow you to logout and it will destroy your current session.
 
+Here is part of my header file which can be found in <b>"app/views/layouts/_header.html.erb"</b><br>
+     
+    <ul class="nav pull-right">
+      <li><%= link_to "Home",         root_path %></li>
+      <li><%= link_to "Help",         help_path %></li>
+      <li><%= link_to "Admin",        new_admin_session_path %></li>
+      <% if user_signed_in? %>
+        <li id="fat-menu" class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+            Account <b class="caret"></b>
+          </a>
+          <ul class="dropdown-menu">
+            <li><%= link_to "Profile", edit_user_registration_path %></li>
+            <li><%= link_to "Settings", '#' %></li>
+            <li class="divider"></li>
+            <li>
+              <%= link_to "Logout", destroy_user_session_path, :method => :delete %>
+            </li>
+          </ul>
+        </li>
+        <li> <%= link_to "Logout", destroy_user_session_path, :method => :delete %></li>
+      <% else %>
+        <li><%= link_to "Sign in", new_user_session_path %></li>
+      <% end %>
+    </ul>
 
