@@ -16,7 +16,7 @@ In this tutorial I will be using the following gems
 Using PostgreSQL is optional. If you would like to use it then you can follow the railscast to learn how to set it up. http://railscasts.com/episodes/342-migrating-to-postgresql
 
 This tutorial will show you how to create two models within devise. We will create a User and Admin model.
-<h2>Installing Devise</h2>
+<h3>Installing Devise</h3>
 First we will install devise.
 
     $ gem install devise
@@ -27,7 +27,7 @@ This will install devise. After that we need to add devise into your Gemfile. Th
 within your Gemfile. Your Gemfile is within your application's root folder. Next run the generator by using the command
 
     $ rails generate devise:install
-<h2>Generating a User Model</h2>
+<h3>Generating a User Model</h3>
 Next you should create a model called user.
 
     $ rails generate devise user
@@ -84,3 +84,38 @@ Here is part of my header file which can be found in <b>"app/views/layouts/_head
       <% end %>
     </ul>
 
+If a user is signed in; show a link to users, profile, settings, and logout. Otherwise show the link to sign in.
+
+For the home page of my app I include the link to sign up. The link path to sign up is
+    
+    new_user_registration_path
+My example can be found in <b>"app/views/static_pages/home.html.erb"</b>
+
+    <%= link_to "Sign up now!", new_user_registration_path, class: "btn btn-large btn-primary" %>
+<h3>Generating an Admin Model</h3>
+Next we will generate the admin model.
+
+    $ rails generate devise Admin
+Then you should migrate the database by running
+
+    $ rake db:migrate
+You should see something like this:
+
+    ==  DeviseCreateAdmins: migrating =============================================
+    -- create_table(:admins)
+    -&gt; 0.1063s
+    -- add_index(:admins, :email, {:unique=&gt;true})
+    -&gt; 0.0666s
+    -- add_index(:admins, :reset_password_token, {:unique=&gt;true})
+    -&gt; 0.0446s
+    ==  DeviseCreateAdmins: migrated (0.2180s) ====================================
+The generated admin model can be found here:
+
+http://localhost:3000/admins/sign_in<br>
+http://localhost:3000/admins/sign_up
+
+<h3>Generating Views for Devise</h3>
+We also will generate the views for both of the models.
+
+    $ rails generate devise:views
+You can see the views are generated for devise in the devise folder. <b>"app/views/devise"</b>
