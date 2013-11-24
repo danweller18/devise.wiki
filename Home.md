@@ -20,3 +20,4 @@ You can find all of my devise tutorials <a href= "https://github.com/ravensfan55
 This is the order I would recommend reading the tutorials in:
 * <a href= "https://github.com/ravensfan55222/devise/wiki/Creating-User-and-Admin-Model-using-Devise-Rails-4.0">Creating User and Admin Model using Devise Rails 4.0</a>
 * <a href= "https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model">Adding a Username to the User & Admin model</a>
+* <a href= "https://github.com/ravensfan55222/devise/wiki/Allow-Users-and-Admin-to-Sign-In-with-Username-or-Email">Allow Users and Admin to Sign In with Username or Email</a>
