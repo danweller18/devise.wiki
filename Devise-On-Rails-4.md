@@ -11,3 +11,6 @@ In this tutorial I will be using the following gems
 
     Rails 4.0
     Devise 3.2
+The first tutorial is called <a href= "https://github.com/ravensfan55222/devise/wiki/Creating-User-and-Admin-Model-using-Devise-Rails-4.0">Creating User and Admin Model using Devise Rails 4.0</a>
+
+You can find all of my devise tutorials <a href= "https://github.com/ravensfan55222/devise/wiki/_pages">here</a> 
