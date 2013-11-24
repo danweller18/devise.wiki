@@ -74,3 +74,5 @@ Add
 
     <p><%= f.label :login %><br />
     <%= f.text_field :login %></p>
+
+I used this page as a guide to help write this: [How To: Allow users to sign in using their username or email address](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address)
