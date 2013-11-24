@@ -1,5 +1,5 @@
 <h1>Devise Tutorials</h1>
-In these tutorials I will show you how to install devise. I decided to make this tutorial because it is hard to find a good resource for configuring Devise on Rails 4.0. As I learn devise, I will make tutorials on how to implement devise. These tutorial will NOT teach you the basics of Ruby on Rails. It is intended to help those who have a basic understanding of Ruby on Rails.
+In these tutorials I will show you how to install devise. I decided to make this tutorial because it is hard to find a good resource for configuring Devise on Rails 4.0. As I learn devise, I will make tutorials on how to implement devise. Theses tutorials will NOT teach you the basics of Ruby on Rails. It is intended to help those who have a basic understanding of Ruby on Rails.
 
 If you would like a good place to start learning Ruby on Rails, read and complete
 http://ruby.railstutorial.org/ruby-on-rails-tutorial-book by Michael Hartl
@@ -15,3 +15,8 @@ In this tutorial I will be using the following gems
 The first tutorial is called <a href= "https://github.com/ravensfan55222/devise/wiki/Creating-User-and-Admin-Model-using-Devise-Rails-4.0">Creating User and Admin Model using Devise Rails 4.0</a>
 
 You can find all of my devise tutorials <a href= "https://github.com/ravensfan55222/devise/wiki/_pages">here</a> 
+
+
+This is the order I would recommend reading the tutorials in:
+* <a href= "https://github.com/ravensfan55222/devise/wiki/Creating-User-and-Admin-Model-using-Devise-Rails-4.0">Creating User and Admin Model using Devise Rails 4.0</a>
+* <a href= "https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model">Adding a Username to the User & Admin model</a>
