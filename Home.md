@@ -1,4 +1,5 @@
-In this tutorial I will show you how to install Devise. I decided to make this tutorial because it is hard to find a good resource for installing Devise on Rails 4.0. This tutorial will NOT teach you the basics of Ruby on Rails. It is intended to help those who have a basic understanding of Ruby on Rails.
+<h1>Devise Tutorials</h1>
+In these tutorials I will show you how to install devise. I decided to make this tutorial because it is hard to find a good resource for configuring Devise on Rails 4.0. As I learn devise, I will make tutorials on how to implement devise. These tutorial will NOT teach you the basics of Ruby on Rails. It is intended to help those who have a basic understanding of Ruby on Rails.
 
 If you would like a good place to start learning Ruby on Rails, read and complete
 http://ruby.railstutorial.org/ruby-on-rails-tutorial-book by Michael Hartl
