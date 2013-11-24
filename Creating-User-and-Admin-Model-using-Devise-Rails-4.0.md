@@ -116,3 +116,5 @@ We also will generate the views for both of the models.
 
     $ rails generate devise:views
 You can see the views are generated for devise in the devise folder. <b>"app/views/devise"</b>
+
+Next I would recommend looking at <a href= "https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model">Adding a Username to the User & Admin model</a>
