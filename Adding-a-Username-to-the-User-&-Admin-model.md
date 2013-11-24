@@ -26,6 +26,11 @@ In order to get the username to work you need to add strong parameters to the ap
 
 This will whitelist all of the parameters that you list. This is a very good feature to use because we only want to allow the user to sign up and sign in using these parameters.
 
+
+You can optionally add this line to whitelist the account settings.
+
+    devise_parameter_sanitizer.for(:account_update) {|u| u.permit(:username, :email, :password, :password_confirmation, :current_password)}
+
 Next we will generate the username for the admin model.
 
     $ rails generate migration add_username_to_admin username:string:uniq
