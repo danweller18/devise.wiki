@@ -49,3 +49,5 @@ The devise views must be edited in order for the username field to appear in the
     <div><%= f.label :username %><br />
     <%= f.text_field :username %></div>
 This will allow the username field for the User and the Admin.
+
+Next I would recommend looking at <a href= "https://github.com/ravensfan55222/devise/wiki/Allow-Users-to-Sign-In-with-Username-or-Email">Allow Users to Sign In with Username or Email</a>
