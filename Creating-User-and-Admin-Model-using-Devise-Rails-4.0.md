@@ -1,17 +1,3 @@
-In this tutorial I will show you how to install Devise. I decided to make this tutorial because it is hard to find a good resource for installing Devise on Rails 4.0. This tutorial will NOT teach you the basics of Ruby on Rails. It is intended to help those who have a basic understanding of Ruby on Rails.
-
-If you would like a good place to start learning Ruby on Rails, read and complete
-http://ruby.railstutorial.org/ruby-on-rails-tutorial-book by Michael Hartl
-
-Other good resources are:<br>
-Devise Github page https://github.com/plataformatec/devise<br>
-Railscasts http://railscasts.com/
-
-In this tutorial I will be using the following gems
-
-    Rails 4.0
-    Devise 3.2
-
 This tutorial will show you how to create two models within devise. We will create a User and Admin model.
 <h3>Installing Devise</h3>
 First we will install devise.
