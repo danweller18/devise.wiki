@@ -92,6 +92,10 @@ Next you want to overwrite devise's find_for_database_authentication method. In 
         where(conditions).first
       end
     end
+You can add validations for the username. In <b>"app/models/admin.rb"</b> you should add something like this:
 
+    validates :username, presence: true, length: {maximum: 255}, uniqueness: { case_sensitive: false }, format: { with: /\A[a-zA-Z0-9]*\z/, message: "may only contain letters and numbers." }
+
+The views should already be configured when we configured them in the earlier section of this tutorial. 
 
 I used this page as a guide to help write this: [How To: Allow users to sign in using their username or email address](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address)
