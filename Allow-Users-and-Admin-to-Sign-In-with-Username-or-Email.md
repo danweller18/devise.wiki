@@ -1,5 +1,7 @@
 This tutorial will show you how the user can login with their username or email. If you have not read my tutorial on [how to add a username](https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model) then please do so. 
 
+<h3>Login to user model with username or email</h3>
+
 First we can create a virtual login attribute. In the <b>"app/models/user.rb"</b> file you should add
     
     attr_accessor :login
@@ -74,5 +76,22 @@ Add
 
     <p><%= f.label :login %><br />
     <%= f.text_field :login %></p>
+
+<h3>Login to admin model with username or email</h3>
+
+To start we should add a virtual login attribute. In the <b>"app/models/admin.rb"</b> file you should add
+    
+    attr_accessor :login
+Next you want to overwrite devise's find_for_database_authentication method. In <b>"app/models/admin.rb"</b> you need to insert
+
+    def self.find_first_by_auth_conditions(warden_conditions)
+      conditions = warden_conditions.dup
+      if login = conditions.delete(:login)
+        where(conditions).where(["username = :value OR lower(email) = lower(:value)", { :value => login }]).first
+      else
+        where(conditions).first
+      end
+    end
+
 
 I used this page as a guide to help write this: [How To: Allow users to sign in using their username or email address](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address)
