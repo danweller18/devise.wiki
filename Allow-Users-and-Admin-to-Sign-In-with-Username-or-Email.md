@@ -1,5 +1,7 @@
 This tutorial will show you how the user can login with their username or email. If you have not read my tutorial on [how to add a username](https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model) then please do so. 
 
+This tutorial was made using Rails 4 and Devise 3
+
 <h3>Login to user model with username or email</h3>
 
 First we can create a virtual login attribute. In the <b>"app/models/user.rb"</b> file you should add
