@@ -101,3 +101,5 @@ You can add validations for the username. In <b>"app/models/admin.rb"</b> you sh
 The views should already be configured when we configured them in the earlier section of this tutorial. 
 
 I used this page as a guide to help write this: [How To: Allow users to sign in using their username or email address](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address)
+
+Next I would recommend looking at [Allow Users and Admin to Update Their Account Without Providing a Password](https://github.com/ravensfan55222/devise/wiki/Allow-Users-and-Admin-to-Update-Their-Account-Without-Providing-a-Password)
