@@ -1,3 +1,5 @@
+This tutorial was made using Rails 4 and Devise 3
+
 We can begin by adding a username as a string into the database.
 
     $ rails generate migration add_username_to_users username:string:uniq
