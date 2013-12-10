@@ -36,3 +36,13 @@ Next we will add the content to the registrations_controller. NOTE** Make sure t
           render "edit"
         end
       end
+
+Next you will need to route registrations to the new controller we just created. **"config/routes.rb"**
+
+    devise_for :users, :controllers => { :registrations => "registrations" }
+
+<h3>Update Admin Account Without Password</h3>
+
+I used this page as a guide to help write this: [How To: Allow users to edit their account without providing a password](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-edit-their-account-without-providing-a-password)
+
+I also used chapter two of this book to help: [Learning Devise for Rails](http://www.packtpub.com/learning-devise-for-rails/book)
