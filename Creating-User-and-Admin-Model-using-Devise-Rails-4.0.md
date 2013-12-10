@@ -1,4 +1,6 @@
 This tutorial will show you how to create two models within devise. We will create a User and Admin model.
+
+This tutorial was made using Rails 4 and Devise 3
 <h3>Installing Devise</h3>
 First we will install devise.
 
