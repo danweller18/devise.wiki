@@ -22,3 +22,4 @@ This is the order I would recommend reading the tutorials in:
 * <a href= "https://github.com/ravensfan55222/devise/wiki/Adding-a-Username-to-the-User-&-Admin-model">Adding a Username to the User & Admin model</a>
 * <a href= "https://github.com/ravensfan55222/devise/wiki/Allow-Users-and-Admin-to-Sign-In-with-Username-or-Email">Allow Users and Admin to Sign In with Username or Email</a>
 * <a href= "https://github.com/ravensfan55222/devise/wiki/Allow-Users-and-Admin-to-Update-Their-Account-Without-Providing-a-Password">Allow Users and Admin to Update Their Account Without Providing a Password</a>
+* <a href= "https://github.com/ravensfan55222/devise/wiki/Flash-Messages-Twitter-Bootstrap-and-Devise">Flash Messages Twitter Bootstrap and Devise</a>
