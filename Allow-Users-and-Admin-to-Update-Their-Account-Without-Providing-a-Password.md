@@ -114,3 +114,5 @@ Next you will need to route registrations to the registrations controller just l
 I used this page as a guide to help write this: [How To: Allow users to edit their account without providing a password](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-edit-their-account-without-providing-a-password)
 
 I also used chapter two of this book to help: [Learning Devise for Rails](http://www.packtpub.com/learning-devise-for-rails/book)
+
+Next I would recommend looking at <a href= "https://github.com/ravensfan55222/devise/wiki/Flash-Messages-Twitter-Bootstrap-and-Devise">Flash Messages Twitter Bootstrap and Devise</a>
