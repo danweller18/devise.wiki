@@ -13,7 +13,7 @@ This will add the username into the database.
     -> 0.0012s
     ==  AddUsernameToUsers: migrated (0.0018s) ====================================
 
-In order to get the username to work you need to add strong parameters to the application controller. You can find this in “app/controllers/application_controller.rb”
+In order to get the username to work you need to add strong parameters to the application controller. You can find this in **“app/controllers/application_controller.rb”**
 
     class ApplicationController < ActionController::Base
       before_filter :configure_permitted_parameters, if: :devise_controller?
