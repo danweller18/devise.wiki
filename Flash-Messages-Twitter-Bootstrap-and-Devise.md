@@ -92,3 +92,5 @@ Within my **"app/assets/stylesheets/custom.css.scss"** I have:
         color: #468847;
         text-align: left;
      }
+
+Next I would recommend looking at <a href= "https://github.com/ravensfan55222/devise/wiki/Allow-Users-to-View-Profile-and-List-All-Users">Allow Users to View Profile and List All Users</a>
