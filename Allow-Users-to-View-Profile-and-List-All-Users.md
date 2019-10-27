@@ -3,7 +3,7 @@ This tutorial was made using Rails 4 and Devise 3
 This tutorial will show you how to list all of the users on one page. I will also show you how to allow the user to view their own profile.
 
 <h3>List all of the Users</h3>
-First create a users controller. You can type to generate files for a users controller:
+First, create a users controller. You can type to generate files for a users controller:
 
     rails generate controller Users index
 
@@ -22,7 +22,8 @@ Delete the route for users/home and add this:
     match '/users',   to: 'users#index',   via: 'get'
 
 <h3>Allow Users to View Their Profile</h3>
-First go to the users controller in **"app/controllers/users_controller.rb"** and Add a show method. This will allow you to include the username in the routes.
+
+First, go to the users controller in **"app/controllers/users_controller.rb"** and Add a show method. This will allow you to include the username in the routes.
 
     def show
       @user = User.find_by_username(params[:id])
